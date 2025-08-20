@@ -1,0 +1,14 @@
+{
+  "name": "guessthenumber",
+  "version": "1.0.0",
+  "description": "mini game for numbers",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "author": "luis agusvivas",
+  "license": "ISC",
+  "dependencies": {
+    "parcel": "^2.15.4"
+  }
+}
