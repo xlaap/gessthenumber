@@ -1,0 +1,5 @@
+#in order to be ignord
+parcel-cache/
+#carpeta buld 
+dist
+node_modules
